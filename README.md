@@ -3,10 +3,10 @@ Arduino library for hall-effect / pulse-output liquid flow sensors.
 
 ## Features
 
-- Non-blocking measurement (uses `millis()`, no `delay()`)
+- Non-blocking measurement (uses millis(), no delay())
 - Reports flow rate (L/min) and accumulated volume (L)
 - Only masks the sensor pin's own external interrupt when reading the
-  shared counter — `millis()`, Serial, ADC, etc. keep running
+  shared counter — millis(), Serial, ADC, etc. keep running
 - Configurable calibration and measurement window at runtime
 
 ## Installation
