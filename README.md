@@ -28,7 +28,7 @@ search **Flowmeter** → Install.
 Or download the repo and use **Sketch → Include Library → Add .ZIP Library…**
 
 ## Quick start
-
+```
 #include <Flowmeter.h>
 
 Flowmeter flow(2, 7.5f)   // pin 2, 7.5 pulses/sec per L/min
