@@ -1,5 +1,5 @@
-#ifndef FLOW_SENSOR_H
-#define FLOW_SENSOR_H
+#ifndef FLOW_METER_H
+#define FLOW_METER_H
 
 #include <Arduino.h>
 
