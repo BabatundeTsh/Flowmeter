@@ -33,11 +33,11 @@ Or download the repo and use **Sketch → Include Library → Add .ZIP Library�
 ## Quick start
 
 #include <Flowmeter.h>
-Flowmeter flow(2, 7.5f);   // pin 2, 7.5 pulses/sec per L/min
+&#x20;Flowmeter flow(2, 7.5f);   // pin 2, 7.5 pulses/sec per L/min
 
-void setup() { 
-Serial.begin(9600);
-flow.begin(); 
+&#x20;void setup() { 
+&#x20;Serial.begin(9600);
+&#x20;flow.begin(); 
 }
 
 void loop() {
