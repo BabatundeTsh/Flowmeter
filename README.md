@@ -54,14 +54,14 @@ void loop() {
 
 | Method | Description |
 |---|---|
-| `Flowmeter(pin, pulsesPerLpm)` | Construct. `pulsesPerLpm` is your sensor's K-factor. |
-| `bool begin()` | Attach the ISR. Returns `false` if another instance already owns it. |
-| `bool update()` | Call in `loop()`. Returns `true` when a new reading is ready. |
-| `float flow()` | Last measured flow, L/min. |
-| `float volume()` | Accumulated volume, L. |
-| `void resetVolume()` | Zero the volume accumulator. |
-| `void setWindow(ms)` | Measurement window (default 1000 ms). Longer = smoother. |
-| `void setCalibration(k)` | Change K-factor at runtime. |
+| Flowmeter(pin, pulsesPerLpm) | Construct. pulsesPerLpm is your sensor's K-factor. |
+| bool begin() | Attach the ISR. Returns false if another instance already owns it. |
+| bool update() | Call in loop(). Returns true when a new reading is ready. |
+| float flow() | Last measured flow, L/min. |
+| float volume() | Accumulated volume, L. |
+| void resetVolume() | Zero the volume accumulator. |
+| void setWindow(ms) | Measurement window (default 1000 ms). Longer = smoother. |
+| void setCalibration(k) | Change K-factor at runtime. |
 
 ## Calibration
 
