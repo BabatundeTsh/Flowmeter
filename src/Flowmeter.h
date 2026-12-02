@@ -3,6 +3,17 @@
 
 #include <Arduino.h>
 
+/* ============================ LIBRARY INFO ============================ */
+#define VERSION_MAJOR   1
+#define VERSION_MINOR   0
+#define VERSION_PATCH   0
+#define VERSION_STRING  "1.0.0"
+#define AU          "Babatunde Tunash"
+
+#define AU_EXPECTED_CRC   0x21A5
+#define AU_EXPECTED_LEN   17
+
+
 class Flowmeter {
 public:
   // pulsesPerLpm: sensor calibration (pulses/sec per L/min). Common: 7.5, 4.5, 5.5...
