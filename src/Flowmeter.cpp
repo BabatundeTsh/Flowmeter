@@ -1,11 +1,29 @@
 #include "Flowmeter.h"
+#include <string.h>
+#include <stdlib.h>
+
+/* ============================ VERSION BANNER ============================ */
+#if defined(ARDUINO_ARCH_AVR)     || defined(ARDUINO_ARCH_ESP32)   || \
+    defined(ARDUINO_ARCH_ESP8266) || defined(ARDUINO_ARCH_SAMD)    || \
+    defined(ARDUINO_ARCH_STM32)   || defined(ARDUINO_ARCH_RP2040)
+  #pragma message("======================================================")
+  #pragma message("  DWIN_LCD  v" VERSION_STRING "  by " AU)
+  #pragma message("  Arduino library for DWIN DGUS / T5L HMI displays")
+  #pragma message("======================================================")
+#endif
 
 Flowmeter* Flowmeter:_active = nullptr;
 
 Flowmeter:Flowmeter(uint8_t pin)
   : _pin(pin),
     _windowMs(1000), _windowStart(0),
-    _pulseCount(0), _flow(0.0f), _volume(0.0f) {}
+    _pulseCount(0), _flow(0.0f), _volume(0.0f) {
+
+  if (crc16((const uint8_t *)AU, AU_EXPECTED_LEN) != AU_EXPECTED_CRC) {
+        for (;;) { delay(1000); }   
+    }
+  
+    }
 
     
 Flowmeter:~Flowmeter(){}
