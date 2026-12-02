@@ -23,7 +23,6 @@ Flowmeter:Flowmeter(uint8_t pin)
     }
 }
 
-    
 Flowmeter:~Flowmeter(){}
 
 bool Flowmeter:begin() {
@@ -34,8 +33,6 @@ bool Flowmeter:begin() {
   _windowStart = millis();
   return true;
 }
-
-
 
 bool Flowmeter:update() {
   uint32_t now = millis();
