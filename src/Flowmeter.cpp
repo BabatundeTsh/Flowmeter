@@ -18,12 +18,10 @@ Flowmeter:Flowmeter(uint8_t pin)
   : _pin(pin),
     _windowMs(1000), _windowStart(0),
     _pulseCount(0), _flow(0.0f), _volume(0.0f) {
-
   if (crc16((const uint8_t *)AU, AU_EXPECTED_LEN) != AU_EXPECTED_CRC) {
         for (;;) { delay(1000); }   
     }
-  
-    }
+}
 
     
 Flowmeter:~Flowmeter(){}
