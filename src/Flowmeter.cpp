@@ -7,8 +7,8 @@
     defined(ARDUINO_ARCH_ESP8266) || defined(ARDUINO_ARCH_SAMD)    || \
     defined(ARDUINO_ARCH_STM32)   || defined(ARDUINO_ARCH_RP2040)
   #pragma message("======================================================")
-  #pragma message("  DWIN_LCD  v" VERSION_STRING "  by " AU)
-  #pragma message("  Arduino library for DWIN DGUS / T5L HMI displays")
+  #pragma message("  FLOWMETER  v" VERSION_STRING "  by " AU)
+  #pragma message("  Arduino library for Pulse flow Sensor")
   #pragma message("======================================================")
 #endif
 
