@@ -13,6 +13,16 @@
 
 </div>
 
+## Author
+
+**Babatunde Tsh**
+
+- 📧 Email: Babatunadg@gmail.com
+- 🔗 GitHub: [BabatundeTsh](https://github.com/BabatundeTsh)
+- 📦 Repository: [HydrostaticLevel](https://github.com/BabatundeTsh/Flowmeter)
+
+---
+
 ## Features
 
 - Non-blocking measurement (uses millis(), no delay())
