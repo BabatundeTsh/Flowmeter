@@ -19,7 +19,7 @@
 
 - 📧 Email: Babatunadg@gmail.com
 - 🔗 GitHub: [BabatundeTsh](https://github.com/BabatundeTsh)
-- 📦 Repository: [HydrostaticLevel](https://github.com/BabatundeTsh/Flowmeter)
+- 📦 Repository: [Flowmeter](https://github.com/BabatundeTsh/Flowmeter)
 
 ---
 
