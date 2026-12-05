@@ -100,7 +100,7 @@ See the [LICENSE](LICENSE) file for details.
 
 If you encounter any issues, have questions, or want to contribute:
 
-- Open an issue on [GitHub](https://github.com/BabatundeTsh/HydrostaticLevel/issues).
+- Open an issue on [GitHub](https://github.com/BabatundeTsh/Flowmeter/issues).
 - Contact the author: **Babatunadg@gmail.com**
 
 ---
